@@ -34,7 +34,7 @@ AROS_UFH3(IPTR, signal_hook,
     D(
         struct KernelBase *KernelBase = __kernelBase;
         int cpunum = KrnGetCPUNumber();
-        bug("[Exec] CPU%03d: Using IPI to do Signal(%p, %08x), SysBase=%p\n", cpunum, msg->target, msg->sigset, SysBase);
+        bug("[Exec] CPU%03d: Using IPI to do Signal(%p, %08x), SysBase=%p\n", cpunum, target, sigset, SysBase);
     );
     
     Signal(target, sigset);
